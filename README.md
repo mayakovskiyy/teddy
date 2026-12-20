@@ -1,2 +1,2 @@
 # teddy
-A simple TUI for Caddy.
+A simple web dashboard for Caddy.
